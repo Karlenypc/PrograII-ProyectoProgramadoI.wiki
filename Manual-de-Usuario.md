@@ -30,7 +30,8 @@ Este sistema fue diseñado como simulación de un programa de uso médico en el 
 ![](https://s4.aconvert.com/convert/p3r68-cdx67/apeiw-6btw9.jpg)
 
 <p>Las flechas de la parte superior permite el cambio de fechas dentro del calendario.
-<p>El cuadro de texto que se encuentra en la parte inferior es en el que el usuario digita la información relevante a la agendación de la cita la cual se visualizará en el cuadro de texto del medio.
+<p>El cuadro de texto que se encuentra en la parte inferior es en el que el usuario digita la información relevante al momento de agendar de la cita la cual se visualizará en el cuadro de texto del medio.
 <p>En la esquina inferior izquierda se encuentra la hora y fecha de la cita y esta habilitada su modificación.
 <p>El botón "Agregar" guarda la información de la cita y la agenda y el botón de "Borrar" elimina el último registro de cita.
+<p> También se encuentra disponible la opción de que el usuario escoja el medico y describa su padecimiento.
 
