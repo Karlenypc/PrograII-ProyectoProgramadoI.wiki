@@ -1,8 +1,9 @@
-## Bienvenido a el Manual de Usuario de SA Centro Médico
 
 ![](https://i.ibb.co/bQ7C82t/Untitled-1.png)
 ### Propósito:
 Este sistema fue diseñado como simulación de un programa de uso médico en el se encuentra información fundamental para el usuario como registro de clínicas con su respectiva información de contacto, permite al usuario registrarse, visualizar datos importantes como tipos de padecimientos y los procedimientos realizados, buscar información de los médicos dentro de la base de datos y adicional a esto permite agendar citas. El sistema fue creado con el objetivo de aplicar todos los conceptos aprendidos hasta el momento como forma de practica y como desarrollo del proyecto I de Programación II.
+
+### Bienvenido a el Manual de Usuario de SA Centro Médico
 
 <p>Este primer panel permite al usuario ingresar información personal así como de padecimientos y almacenarla dentro de la base de datos.
 
@@ -20,7 +21,16 @@ Este sistema fue diseñado como simulación de un programa de uso médico en el 
 
 ![](https://i.ibb.co/VYC1Q3M/Whats-App-Image-2021-02-28-at-6-18-07-PM.jpg)
 
-<p>De está forma: 
+<p>De está manera: 
 
 ![](https://i.ibb.co/qpZg9RQ/Whats-App-Image-2021-02-28-at-7-27-07-PM.jpg)
+
+<p> Este último panel permite agendar citas al usuario.
+
+![](https://i.ibb.co/zmX527w/Whats-App-Image-2021-02-28-at-5-28-40-PM.jpg)
+
+<p>Las flechas de la parte superior permite el cambio de fechas dentro del calendario.
+<p>El cuadro de texto que se encuentra en la parte inferior es en el que el usuario digita la información relevante a la agendación de la cita la cual se visualizará en el cuadro de texto del medio.
+<p>En la esquina inferior izquierda se encuentra la hora y fecha de la cita y esta habilitada su modificación.
+<p>El botón "Agregar" guarda la información de la cita y la agenda y el botón de "Borrar" elimina el último registro de cita.
 
