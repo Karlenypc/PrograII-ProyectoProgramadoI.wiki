@@ -27,7 +27,7 @@ Este sistema fue diseñado como simulación de un programa de uso médico en el 
 
 <p> Este último panel permite agendar citas al usuario.
 
-![](https://i.ibb.co/zmX527w/Whats-App-Image-2021-02-28-at-5-28-40-PM.jpg)
+![](https://s4.aconvert.com/convert/p3r68-cdx67/apeiw-6btw9.jpg)
 
 <p>Las flechas de la parte superior permite el cambio de fechas dentro del calendario.
 <p>El cuadro de texto que se encuentra en la parte inferior es en el que el usuario digita la información relevante a la agendación de la cita la cual se visualizará en el cuadro de texto del medio.
