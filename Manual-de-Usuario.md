@@ -16,7 +16,9 @@ Este sistema fue diseñado como simulación de un programa de uso médico en el 
 <p>De está forma:
 
 ![](https://s4.aconvert.com/convert/p3r68-cdx67/a8497-1t0l6.jpg)
-<p> Para enviar la calificacion debe presionar sobre el boton calificar y seguir los siguientes pasos:
+
+<p> Para enviar la calificación debe presionar sobre el botón calificar y seguir los siguientes pasos:
+
 ![](https://s4.aconvert.com/convert/p3r68-cdx67/a17uv-1u9ck.jpg)
 
 
