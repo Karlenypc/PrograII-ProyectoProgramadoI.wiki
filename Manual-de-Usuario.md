@@ -5,7 +5,7 @@ Este sistema fue diseñado como simulación de un programa de uso médico en el 
 
 ### Bienvenido a el Manual de Usuario de SA Centro Médico
 
-<p>Este primer panel permite al usuario ingresar información personal así como de padecimientos y almacenarla dentro de la base de datos.
+<p>Este primer panel permite al usuario ingresar información personal como nombre, apellido, numero de cedula, edad, correo electrónico y además de cargar una foto de el, si este lo desea,  así como de padecimientos y almacenarla dentro de la base de datos.
 
 ![](https://i.ibb.co/G0kndC5/Whats-App-Image-2021-02-28-at-7-26-46-PM.jpg)  
 
