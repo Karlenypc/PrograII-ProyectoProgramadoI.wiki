@@ -17,6 +17,7 @@ Este sistema fue diseñado como simulación de un programa de uso médico en el 
 
 ![](https://s4.aconvert.com/convert/p3r68-cdx67/a8497-1t0l6.jpg)
 <p> Para enviar la calificacion debe presionar sobre el boton calificar y seguir los siguientes pasos:
+![](https://s4.aconvert.com/convert/p3r68-cdx67/a17uv-1u9ck.jpg)
 
 
 <p> De la misma forma al panel anterior acá se encuentra la base de datos de clínicas, el botón de "Ver" permite visualizar de forma detallada la información de contacto.
