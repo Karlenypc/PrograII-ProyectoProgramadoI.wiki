@@ -21,6 +21,16 @@ Este sistema fue diseñado como simulación de un programa de uso médico en el 
 
 ![](https://s4.aconvert.com/convert/p3r68-cdx67/a17uv-1u9ck.jpg)
 
+<p> Para enviar un correo electrónico, el usuario debe presionar sobre el botón enviar correo luego le aparecerá la siguiente confirmación:
+![](https://s4.aconvert.com/convert/p3r68-cdx67/azauk-zk8qp.jpg)
+
+<p> Al digitar "SI", podrá digitar el asunto del correo, como muestra la imagen:
+
+![](https://s4.aconvert.com/convert/p3r68-cdx67/aw6j4-858uh.jpg)
+
+<p> Finalmente escribir su mensaje al Medico, si  todo esta correcto le aparecera un mensaje de "Se enviado el correo "Asunto" correctamente" 
+
+![](https://www.aconvert.com/es/file.php)
 
 <p> De la misma forma al panel anterior acá se encuentra la base de datos de clínicas, el botón de "Ver" permite visualizar de forma detallada la información de contacto.
 
