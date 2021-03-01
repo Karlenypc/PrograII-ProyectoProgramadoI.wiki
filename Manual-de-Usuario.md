@@ -4,3 +4,23 @@
 ### Propósito:
 Este sistema fue diseñado como simulación de un programa de uso médico en el se encuentra información fundamental para el usuario como registro de clínicas con su respectiva información de contacto, permite al usuario registrarse, visualizar datos importantes como tipos de padecimientos y los procedimientos realizados, buscar información de los médicos dentro de la base de datos y adicional a esto permite agendar citas. El sistema fue creado con el objetivo de aplicar todos los conceptos aprendidos hasta el momento como forma de practica y como desarrollo del proyecto I de Programación II.
 
+<p>Este primer panel permite al usuario ingresar información personal así como de padecimientos y almacenarla dentro de la base de datos.
+
+![](https://i.ibb.co/G0kndC5/Whats-App-Image-2021-02-28-at-7-26-46-PM.jpg)  
+
+<p> En está sección se encuentra todos los registros médicos, el botón de "Ver" permite visualizar información detallada de cada médico según la selección del usuario.
+
+![](https://i.ibb.co/LZfBpWr/Whats-App-Image-2021-02-28-at-6-16-26-PM.jpg)
+
+<p>De está forma:
+
+![](https://i.ibb.co/FDd8ccd/Whats-App-Image-2021-02-28-at-7-27-36-PM.jpg)
+
+<p> De la misma forma al panel anterior acá se encuentra la base de datos de clínicas, el botón de "Ver" permite visualizar de forma detallada la información de contacto.
+
+![](https://i.ibb.co/VYC1Q3M/Whats-App-Image-2021-02-28-at-6-18-07-PM.jpg)
+
+<p>De está forma: 
+
+![](https://i.ibb.co/qpZg9RQ/Whats-App-Image-2021-02-28-at-7-27-07-PM.jpg)
+
