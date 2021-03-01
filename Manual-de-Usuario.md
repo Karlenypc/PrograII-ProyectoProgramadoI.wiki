@@ -9,13 +9,15 @@ Este sistema fue diseñado como simulación de un programa de uso médico en el 
 
 ![](https://i.ibb.co/G0kndC5/Whats-App-Image-2021-02-28-at-7-26-46-PM.jpg)  
 
-<p> En está sección se encuentra todos los registros médicos, el botón de "Ver" permite visualizar información detallada de cada médico según la selección del usuario.
+<p> En está sección se encuentra todos los registros médicos, el botón de "Ver" permite visualizar información detallada de cada médico según la selección del usuario. El usuario podrá enviar una calificación del Medico y adicionalmente un correo electrónico. 
 
 ![](https://i.ibb.co/LZfBpWr/Whats-App-Image-2021-02-28-at-6-16-26-PM.jpg)
 
 <p>De está forma:
 
-![](https://i.ibb.co/FDd8ccd/Whats-App-Image-2021-02-28-at-7-27-36-PM.jpg)
+![](https://s4.aconvert.com/convert/p3r68-cdx67/a8497-1t0l6.jpg)
+<p> Para enviar la calificacion debe presionar sobre el boton calificar y seguir los siguientes pasos:
+
 
 <p> De la misma forma al panel anterior acá se encuentra la base de datos de clínicas, el botón de "Ver" permite visualizar de forma detallada la información de contacto.
 
